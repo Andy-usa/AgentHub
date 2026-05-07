@@ -68,7 +68,7 @@ Download the latest DMG from [Releases](../../releases), open it, and drag **Age
 Requires macOS 14+ and Swift 6.0+ (Xcode Command Line Tools).
 
 ```bash
-git clone https://github.com/Tim-love/AgentHub.git
+git clone https://github.com/Andy-usa/AgentHub.git
 cd AgentHub
 swift build -c release
 
